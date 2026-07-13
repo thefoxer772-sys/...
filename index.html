@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Angela</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Work+Sans:wght@300;400;500&family=Parisienne&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="scene">
+    <div class="bokeh b1"></div>
+    <div class="bokeh b2"></div>
+    <div class="bokeh b3"></div>
+    <div class="bokeh b4"></div>
+    <div class="bokeh b5"></div>
+    <div class="bokeh b6"></div>
+  </div>
+  <div class="vignette"></div>
+  <div id="blackout" class="blackout"></div>
+
+  <!-- PANTALLA 1: candado con el nombre -->
+  <section id="gate-screen" class="gate-screen">
+    <h1 class="gate-title">La persona<br>que mas te ama</h1>
+    <p class="gate-question">¿Quien es la persona que mas te ama?</p>
+
+    <form id="gate-form" class="gate-form" autocomplete="off">
+      <input
+        id="gate-input"
+        class="gate-input"
+        type="text"
+        placeholder="Escribe su nombre..."
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <div class="gate-buttons">
+        <button type="submit" class="answer-btn">Responder</button>
+        <button type="button" id="skip-btn" class="skip-btn">Saltar pregunta</button>
+      </div>
+    </form>
+
+    <p id="gate-error" class="gate-error"></p>
+  </section>
+
+  <!-- PANTALLA 2: mensaje -->
+  <main id="stage" class="stage" aria-live="polite">
+    <div id="stage-scroll" class="stage-scroll">
+      <p id="lines" class="lines"></p>
+    </div>
+  </main>
+
+  <!-- PANTALLA 3: cierre -->
+  <section id="final-screen" class="final-screen">
+    <button id="replay-btn" class="replay-btn">Volver a empezar</button>
+  </section>
+
+  <audio id="bg-music" src="cancion.mp3" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
